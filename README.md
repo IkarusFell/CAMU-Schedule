@@ -1,5 +1,5 @@
 # Ex08 CAMU Schedule using Bootstrap
-## Date:
+## Date:02/12/2026
 
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
@@ -32,8 +32,82 @@ Publish the website in the LocalHost.
 
 ## PROGRAM :
 
+~~~
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CAMU Schedule</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container mt-4">
+    <h2 class="text-center text-primary">CAMU Schedule</h2>
+    <h5 class="text-center">Class Timetable</h5>
+
+    <table class="table table-bordered table-striped text-center mt-4">
+       
+            <tr>
+                <th>Day</th>
+                <th>9:00 - 10:00</th>
+                <th>10:00 - 11:00</th>
+                <th>11:00 - 12:00</th>
+                <th>1:00 - 2:00</th>
+            </tr>
+        
+
+        <tbody>
+            <tr>
+                <th>Monday</th>
+                <td>-</td>
+                <td>WebApplication</td>
+                <td>-</td>
+                <td>-I</td>
+            </tr>
+
+            <tr>
+                <th>Tuesday</th>
+                <td>-</td>
+                <td>Engineering Design</td>
+                <td>Software Enginneering</td>
+                <td>Python</td>
+            </tr>
+
+            <tr>
+                <th>Wednesday</th>
+                <td>WebApplication</td>
+                <td>-</td>
+                <td>-</td>
+                <td>BEEE</td>
+            </tr>
+
+            <tr>
+                <th>Thursday</th>
+                <td>WebApplication</td>
+                <td>Python</td>
+                <td>CareerDevSkills</td>
+                <td>Engineering Design</td>
+            </tr>
+
+            <tr>
+                <th>Friday</th>
+                <td>CyberLaw</td>
+                <td>-</td>
+                <td>Software Engineering</td>
+                <td>-</td>
+            </tr>
+        </tbody>
+    
+</div>
+
+</body>
+</html>
+
+~~~
 ## OUTPUT:
+<img width="778" height="582" alt="image" src="https://github.com/user-attachments/assets/6af66940-aca4-49b9-a630-3d3bb78363a5" />
+
 
 
 ## RESULT:
